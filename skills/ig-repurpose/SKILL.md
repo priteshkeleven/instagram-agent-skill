@@ -33,6 +33,9 @@ A transcript, an article, a newsletter, a script, a call summary, a livestream.
 If the user gives a URL and this session has a transcript tool, use it;
 otherwise ask them to paste. Read the whole thing before extracting anything.
 
+Ask whose it is if that is not clear. Other people's material can give an idea,
+never the clip, the slides or the words.
+
 If the source is a video the user owns, ask for the file too. A Reel built on
 their own footage beats one built on their own words read again.
 
@@ -79,6 +82,13 @@ every time. Cut on the sentence, not on the breath.
 Order across the week so the strongest claim goes first, the story lands
 midweek, and the mechanism goes last, when the people who liked the earlier
 ones are watching for it.
+
+## Can it be recommended
+
+Read `../../references/instagram-rules.md`. In short: a realistic AI picture,
+video or voice needs Instagram's AI label or it is not shown to non-followers,
+and re-uploading other people's work can stop the whole account being
+recommended. End the output with an `AI LABEL` line, on or not needed, and why.
 
 ## Output
 

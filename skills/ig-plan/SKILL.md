@@ -44,7 +44,8 @@ argument they had. This is where posts come from.
 
 ## What to post
 
-Four to five posts a week, and at least three of them Reels. Reels are the only
+If the user has already set a rhythm for this account, plan to that and skip
+the default. Otherwise four to five posts a week, at least three of them Reels. Reels are the only
 format on Instagram that reliably reaches people who do not follow the account.
 Carousels go deep with the people who already do. Stories are daily and are
 planned separately.

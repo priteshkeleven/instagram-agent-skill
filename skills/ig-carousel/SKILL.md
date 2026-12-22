@@ -89,6 +89,13 @@ type no smaller than 32px, because this is read on a phone at a third of its
 real size. If the project has a brand skill or a design system, use it and do
 not invent a palette.
 
+## Can it be recommended
+
+Read `../../references/instagram-rules.md`. In short: a realistic AI picture,
+video or voice needs Instagram's AI label or it is not shown to non-followers,
+and re-uploading other people's work can stop the whole account being
+recommended. End the output with an `AI LABEL` line, on or not needed, and why.
+
 ## Output
 
 The slide-by-slide copy first, as a numbered list the user can read in ten

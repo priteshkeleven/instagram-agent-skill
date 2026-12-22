@@ -91,6 +91,13 @@ accounts, through Instagram's own tools and approved partners. Bulk DMing
 people who did not interact is not, and it is what gets accounts restricted.
 The rule is simple: **they act first, then you reply.**
 
+## Can it be recommended
+
+Read `../../references/instagram-rules.md`. In short: a realistic AI picture,
+video or voice needs Instagram's AI label or it is not shown to non-followers,
+and re-uploading other people's work can stop the whole account being
+recommended. End the output with an `AI LABEL` line, on or not needed, and why.
+
 ## Output
 
 The frames in order, each with what is on screen, what is said, and which

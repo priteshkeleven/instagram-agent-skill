@@ -141,6 +141,13 @@ Write it separately, every time. It is read before it is heard.
 - **Do not write a script around a trending audio the user cannot use.** If the
   idea needs the user's own voice, say so.
 
+## Can it be recommended
+
+Read `../../references/instagram-rules.md`. In short: a realistic AI picture,
+video or voice needs Instagram's AI label or it is not shown to non-followers,
+and re-uploading other people's work can stop the whole account being
+recommended. End the output with an `AI LABEL` line, on or not needed, and why.
+
 ## Example
 
 ```
